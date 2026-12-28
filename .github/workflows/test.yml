@@ -1,0 +1,40 @@
+# Install and test the signed apt repository on amd64 and arm64.
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    name: apt install (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify signing key, install opcs, and smoke test
+        shell: bash
+        run: |
+          set -euo pipefail
+          gpg --show-keys --with-colons docs/opcs-archive-keyring.gpg | grep -q '82BF111F447042D14B08AF68D2724C1A0E3153FD'
+          sudo install -m 0644 docs/opcs-archive-keyring.gpg /usr/share/keyrings/opcs-archive-keyring.gpg
+          echo "deb [signed-by=/usr/share/keyrings/opcs-archive-keyring.gpg] file:$GITHUB_WORKSPACE/docs stable main" |
+            sudo tee /etc/apt/sources.list.d/opcs.list
+          sudo apt-get update
+          sudo apt-get install -y opcs
+          test "$(opcs --version)" = "opcs 0.6.0"
+          opcs parse H22.9 | grep -q "Lower Digestive Tract"
+          status=0
+          opcs check Z94.2 M10.4 >/dev/null || status=$?
+          test "$status" = 1
+          test "$(opcs fake --count 2 | wc -l)" -eq 2

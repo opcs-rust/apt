@@ -1,0 +1,21 @@
+Package: opcs
+Architecture: arm64
+Version: 0.6.0-1
+Priority: optional
+Section: utils
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 732
+Filename: pool/main/o/opcs/opcs_0.6.0-1_arm64.deb
+Size: 232828
+MD5sum: c9fae32c201c2d234219ee2373183e94
+SHA1: 5a60c3b5f0789d4bb06f88e129ed783a176209b6
+SHA256: efac11c2b6ae7aec7700dec0d94510c10ecd38430e6837548129ccc012738136
+SHA512: 8f1ca878857dda8b4624bdbf7f6a396dbf196c4d31e0866dc13e1592725db0bf62c0d2cadfe5392e5817d34d721f4db87a68747fe53ba5095d00f33e33e4b51c
+Homepage: https://opcs-rust.github.io/
+Description: command line for OPCS-4 procedure codes
+ Parse and check OPCS-4 codes, list chapters and standards, query your own
+ release file, and generate synthetic episodes. It is statically linked and
+ ships no classification content.
+ .
+ Independent work, not affiliated with or endorsed by NHS England.
+

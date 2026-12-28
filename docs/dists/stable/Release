@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Mon, 28 Dec 2026 12:39:02 +0000
+Label: opcs-rust
+Origin: opcs-rust
+Suite: stable
+MD5Sum:
+ db7ce98d5ec19b6610cc77cd7cf2d9f7              879 main/binary-amd64/Packages
+ 006b3340935e1f3841b69c81de83f242              611 main/binary-amd64/Packages.gz
+ ea725e830915e947b7aeb93eb8b01880              879 main/binary-arm64/Packages
+ 8049d989c3cab109bfe19c84c3c25708              611 main/binary-arm64/Packages.gz
+SHA1:
+ 2969414d9286e11d3ce7c5f5b0460f3d0a28780c              879 main/binary-amd64/Packages
+ 2b0971589696146ae44e3527fba59ead74c3b5a0              611 main/binary-amd64/Packages.gz
+ e72eedddb97cf5ed0c4fc5c8400ddf340f5db318              879 main/binary-arm64/Packages
+ f9c9c4a48170d66f30a899768cbd469834185d13              611 main/binary-arm64/Packages.gz
+SHA256:
+ 896d9f6887b0aa7930e610aa77a90cced59811da028a08bf4c1b4646c7ab8af5              879 main/binary-amd64/Packages
+ 74d70f1c5f6de6276821fd1125fa7408d581c9352a2eeaec2b8370b2b7f20cb6              611 main/binary-amd64/Packages.gz
+ 843becb6b7753e421b4948ebd094ec4f7e5ba8f6377bda275af38ce101831753              879 main/binary-arm64/Packages
+ 7a7624ead6dbf49d714f1cde57d59f961fe3aeddaec419d69c32530c05f95045              611 main/binary-arm64/Packages.gz
+SHA512:
+ 8067ae57707b0130701e8fcf7ec914f4f2d68945e2a4ea7de023e76b3debd8ba9ace6f4d3eb50cce40f73e30635d734f054002f4db4b7dd235700fe0da0947cf              879 main/binary-amd64/Packages
+ 70f6c44f974ba1790776244c4051ef610eed5fc60cac3051642b47a56a131388cc53ce03ad8e2c62d5999f9284f6bdcbfed25359631de3be3944f788546c8194              611 main/binary-amd64/Packages.gz
+ c734e3d549274d854f585ed0d01c8939334b9a929a2358849620041594746889d264a1dcef94e114083b56e6ad6e9f09b027ee13e328aedb46710bf1b729003a              879 main/binary-arm64/Packages
+ 277a1354c5f6dc6a991f5e0368cf24b253cedb82e3428fbcae9a3344274740f829e35f474f76c3c83f1eb34bbda9d9c9458ebebf46a3f1601c350cc8e203d540              611 main/binary-arm64/Packages.gz
