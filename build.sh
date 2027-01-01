@@ -2,9 +2,9 @@
 # Build opcs_<version>_<arch>.deb for amd64 and arm64 from the published crate.
 set -eu
 cd "$(dirname "$0")"
-version=0.6.0
+version=0.6.2
 revision=1
-sha256=e58e5e676bfc91f54e63f3669caaa2ec0bdd0bcb9d69c65805f6050d314ac9cb
+sha256=7b5529c9e7d92ce69de7b039089fc7e1ea8871a9e1cc203f1df14444dce50fb0
 image=docker.io/library/rust:1.100-alpine
 
 engine=${CONTAINER_ENGINE:-}

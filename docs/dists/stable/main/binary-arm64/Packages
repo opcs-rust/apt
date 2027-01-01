@@ -1,16 +1,16 @@
 Package: opcs
 Architecture: arm64
-Version: 0.6.0-1
+Version: 0.6.2-1
 Priority: optional
 Section: utils
 Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
-Installed-Size: 732
-Filename: pool/main/o/opcs/opcs_0.6.0-1_arm64.deb
-Size: 232828
-MD5sum: c9fae32c201c2d234219ee2373183e94
-SHA1: 5a60c3b5f0789d4bb06f88e129ed783a176209b6
-SHA256: efac11c2b6ae7aec7700dec0d94510c10ecd38430e6837548129ccc012738136
-SHA512: 8f1ca878857dda8b4624bdbf7f6a396dbf196c4d31e0866dc13e1592725db0bf62c0d2cadfe5392e5817d34d721f4db87a68747fe53ba5095d00f33e33e4b51c
+Installed-Size: 736
+Filename: pool/main/o/opcs/opcs_0.6.2-1_arm64.deb
+Size: 233824
+MD5sum: 1e304752e496fee8a25ca3e20d8d90f8
+SHA1: 6fdbc8d04d1d5d01830d23139d7649b96c3cc1bc
+SHA256: 51fce13ebb85a825c00e1b3256e0a292b5d69351be307849647dd2ef9562903d
+SHA512: 7dc37651561e7ea09b7175a69cac2c2b70814825fa01402682f4c069ebc06e2bf89d999809db5f8de026727f7609ec1bacfd5afcf51070267f6669beb2e8441a
 Homepage: https://opcs-rust.github.io/
 Description: command line for OPCS-4 procedure codes
  Parse and check OPCS-4 codes, list chapters and standards, query your own

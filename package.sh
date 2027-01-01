@@ -2,7 +2,9 @@
 # Runs inside the Rust Alpine container: compile, then assemble the .deb.
 set -eu
 umask 022
-apk add --no-cache dpkg >/dev/null
+# musl 1.2.6-r5 fixes OVE-20261229-0001; refuse to link anything older.
+apk add --no-cache --upgrade dpkg 'musl-dev>=1.2.6-r5' >/dev/null
+apk list --installed musl-dev
 mkdir /src
 tar xzf /apt/build/source.tar.gz -C /src --strip-components=1
 cd /src

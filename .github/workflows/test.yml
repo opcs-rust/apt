@@ -32,7 +32,8 @@ jobs:
             sudo tee /etc/apt/sources.list.d/opcs.list
           sudo apt-get update
           sudo apt-get install -y opcs
-          test "$(opcs --version)" = "opcs 0.6.0"
+          version=$(sed -n 's/^version=//p' build.sh)
+          test "$(opcs --version)" = "opcs $version"
           opcs parse H22.9 | grep -q "Lower Digestive Tract"
           status=0
           opcs check Z94.2 M10.4 >/dev/null || status=$?
